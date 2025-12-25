@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Voting System</title>
+    <link rel="stylesheet" href="style.css">
+    
+
+
+</head>
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <header>
+        <h1>Online Voting System</h1>
+        <p>Please enter your details and select one candidate to vote.</p>
+    </header>
+
+    <!-- ===== VOTER INFORMATION ===== -->
+    <section id="voter-info">
+        <h2>Voter Information</h2>
+
+        <label>NIC Number:</label><br>
+        <input type="text" id="nic"><br><br>
+
+        <label>Full Name:</label><br>
+        <input type="text" id="name"><br><br>
+
+        <label>Email Address:</label><br>
+        <input type="email" id="email"><br><br>
+    </section>
+
+    <!-- ===== CANDIDATES SECTION ===== -->
+    <section id="candidates">
+        <h2>Select Your Candidate</h2>
+
+        <div class="candidate" data-name="Ahmed Raza Khan">
+            <img src="no-profile-picture-icon.webp" alt="Ahmed Raza Khan">
+            <p>Ahmed Raza Khan</p>
+        </div>
+
+        <div class="candidate" data-name="Muhammad Bilal Shaikh">
+            <img src="no-profile-picture-icon.webp" alt="Muhammad Bilal Shaikh">
+            <p>Muhammad Bilal Shaikh</p>
+        </div>
+
+        <div class="candidate" data-name="Hassan Ali Siddiqui">
+            <img src="no-profile-picture-icon.webp" alt="Hassan Ali Siddiqui">
+            <p>Hassan Ali Siddiqui</p>
+        </div>
+
+        <div class="candidate" data-name="Usman Farooq Malik">
+            <img src="no-profile-picture-icon.webp" alt="Usman Farooq Malik">
+            <p>Usman Farooq Malik</p>
+        </div>
+    </section>
+
+    <!-- ===== BUTTONS ===== -->
+    <section id="actions">
+        <button id="confirmVote">Confirm Vote</button>
+        <button id="endVoting">End Voting</button>
+        <button id="resetElection">Reset Election</button>
+    </section>
+
+    <!-- ===== MESSAGE AREA ===== -->
+    <section id="message">
+        <p></p>
+    </section>
+
+    <!-- ===== RESULT SECTION ===== -->
+    <section id="result">
+        <h2>Election Result</h2>
+        <div id="resultData"></div>
+    </section>
+    <script src="script.js"></script>
+
+</body>
+</html>
